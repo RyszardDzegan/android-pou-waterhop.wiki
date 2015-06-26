@@ -35,3 +35,5 @@ Pou jumps on pontoons. He has limited time and wants to travel as far as possibl
 | Clock | Hole   | Yes    | No     | Jump 1      |
 | Clock | Coin   | Yes    | Yes    | **?**       |
 | Clock | Clock  | Yes    | Yes    | Jump 2      |
+
+## [Wireframes](http://ninjamock.com/s/ojyvwg)
