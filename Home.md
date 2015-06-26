@@ -1,5 +1,15 @@
 Welcome to the android-pou-waterhop wiki!
 
+# The application purpose
+
+The purpose of the application is to automate playing the Pou Water Hop game. The ultimate goal is to create a robot that plays the Pou Water Hop game. But prior to that, the robot role will be reduced to monitoring the gameplay state by using smartphone's camera and a human will be responsible for performing any necessary actions to make game progress.
+
+Therefore the application monitors the Pou Water Hop game and decides about the next move. Then a human makes the move and the process repeats.
+
+The application is responsible for taking screenshots from another device on which Pou Water Hop game is on. Then it parses the image in order to figure out the current game state. Now it decides about the next move and notifies a human. After that it waits for confirmation that the move was done.
+
+# Pou Water Hop game overview
+
 ## The game in glance
 ![The Water Hop game screenshot](http://i.ytimg.com/vi/LPGUOKEiFhE/maxresdefault.jpg)
 [GamePlay](https://www.youtube.com/watch?v=Y2Wd9bkMqgo)
@@ -35,5 +45,3 @@ Pou jumps on pontoons. He has limited time and wants to travel as far as possibl
 | Clock | Hole   | Yes    | No     | Jump 1      |
 | Clock | Coin   | Yes    | Yes    | **?**       |
 | Clock | Clock  | Yes    | Yes    | Jump 2      |
-
-## [Wireframes](http://ninjamock.com/s/ojyvwg)
